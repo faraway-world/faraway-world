@@ -21,7 +21,7 @@
 
 ### 💻 Stack & Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=rust,python,cpp,kotlin,typescript,bash,godot,mysql" alt="Tech Stack" height="42">
+  <img src="https://skillicons.dev/icons?i=rust,python,c,cpp,kotlin,typescript,bash,godot,mysql" alt="Tech Stack" height="42">
 </p>
 
 ---
